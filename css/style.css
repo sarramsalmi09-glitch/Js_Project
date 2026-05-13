@@ -1,0 +1,77 @@
+:root {
+    --rose:        #F4A7B9;
+    --rose-fonce:  #e8839b;
+    --creme:       #FFF8F0;
+    --marron:      #8B5E3C;
+    --marron-clair:#C4956A;
+}
+
+body {
+    background-color: var(--creme);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar-sweet {
+    background-color: var(--marron) !important;
+}
+.navbar-sweet .navbar-brand,
+.navbar-sweet .nav-link {
+    color: white !important;
+}
+
+/* Bouton personnalisé */
+.btn-pink {
+    background-color: var(--rose);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    transition: background 0.3s;
+}
+.btn-pink:hover {
+    background-color: var(--rose-fonce);
+    color: white;
+}
+
+/* Titre principal */
+h1, h2 {
+    color: var(--marron);
+    font-weight: 600;
+}
+
+/* Cartes gâteaux */
+.card {
+    border-radius: 15px;
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1) !important;
+}
+
+/* Messages de validation */
+.msg-validation {
+    font-size: 0.82rem;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Panier flottant */
+#panierSection {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--marron);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
